@@ -51,6 +51,8 @@ while True:
     # round(value, 1) rounds a number to one decimal place.
     print("\nTime:", round(elapsed_seconds, 1), "seconds")
     print("Correct words:", correct_count, "/", len(target_words))
+    accuracy = correct_count / len(target_words) * 100
+    print(f"Accuracy: {accuracy:.0f}%")
     print("Speed:", round(words_per_minute, 1), "correct words per minute")
 
     answer = input("\nPlay again? (y/n): ")
